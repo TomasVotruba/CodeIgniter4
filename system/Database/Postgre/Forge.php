@@ -144,7 +144,7 @@ class Forge extends BaseForge
      * Performs a data type mapping between different databases.
      */
     #[Override]
-    protected function _attributeType(array &$attributes)
+    protected function _attributeType(array &$attributes): void
     {
         // Reset field lengths for data types that don't support it
         if (isset($attributes['CONSTRAINT']) && str_contains(strtolower($attributes['TYPE']), 'int')) {
@@ -179,7 +179,7 @@ class Forge extends BaseForge
      * Field attribute AUTO_INCREMENT
      */
     #[Override]
-    protected function _attributeAutoIncrement(array &$attributes, array &$field)
+    protected function _attributeAutoIncrement(array &$attributes, array &$field): void
     {
         if (($attributes['AUTO_INCREMENT'] ?? false) === true) {
             $field['type'] = $field['type'] === 'NUMERIC' || $field['type'] === 'BIGINT' ? 'BIGSERIAL' : 'SERIAL';

@@ -427,7 +427,7 @@ class Fabricator
      *
      * @throws RuntimeException
      */
-    public function makeArray()
+    public function makeArray(): array
     {
         if ($this->formatters !== null) {
             $result = [];

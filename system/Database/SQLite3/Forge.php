@@ -192,7 +192,7 @@ class Forge extends BaseForge
      * Performs a data type mapping between different databases.
      */
     #[Override]
-    protected function _attributeType(array &$attributes)
+    protected function _attributeType(array &$attributes): void
     {
         switch (strtoupper($attributes['TYPE'])) {
             case 'ENUM':
@@ -213,7 +213,7 @@ class Forge extends BaseForge
      * Field attribute AUTO_INCREMENT
      */
     #[Override]
-    protected function _attributeAutoIncrement(array &$attributes, array &$field)
+    protected function _attributeAutoIncrement(array &$attributes, array &$field): void
     {
         if (
             ($attributes['AUTO_INCREMENT'] ?? false) === true

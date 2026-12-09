@@ -242,7 +242,7 @@ class FileLocator implements FileLocatorInterface
      *
      * @return list<array{prefix: non-empty-string, path: non-empty-string}>
      */
-    protected function getNamespaces()
+    protected function getNamespaces(): array
     {
         $namespaces = [];
 

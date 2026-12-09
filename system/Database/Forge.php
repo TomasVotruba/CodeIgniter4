@@ -585,7 +585,7 @@ class Forge
      *
      * @return string SQL string
      */
-    protected function _createTable(string $table, array $attributes)
+    protected function _createTable(string $table, array $attributes): string
     {
         $processedFields = $this->_processFields(true);
 

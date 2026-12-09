@@ -77,10 +77,8 @@ class Commands
      * @deprecated 4.8.0 Use {@see runLegacy()} instead.
      *
      * @param array<array-key, string|null> $params
-     *
-     * @return int
      */
-    public function run(string $command, array $params)
+    public function run(string $command, array $params): int
     {
         @trigger_error(sprintf(
             'Since v4.8.0, "%s()" is deprecated. Use "%s::runLegacy()" instead.',

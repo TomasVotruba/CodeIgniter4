@@ -398,7 +398,7 @@ class ImageMagickHandler extends BaseHandler
      * @throws ImagickDrawException|ImagickException|ImagickPixelException
      */
     #[Override]
-    protected function _text(string $text, array $options = [])
+    protected function _text(string $text, array $options = []): void
     {
         $this->ensureResource();
 

@@ -35,7 +35,7 @@ class Role implements FilterInterface
     }
 
     #[Override]
-    public function before(RequestInterface $request, $arguments = null)
+    public function before(RequestInterface $request, $arguments = null): string
     {
         if (is_array($arguments)) {
             return implode(';', $arguments);

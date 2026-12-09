@@ -2572,11 +2572,9 @@ class BaseBuilder
     /**
      * Compiles an upsert query and returns the sql
      *
-     * @return string
-     *
      * @throws DatabaseException
      */
-    public function getCompiledUpsert()
+    public function getCompiledUpsert(): string
     {
         [$currentTestMode, $this->testMode] = [$this->testMode, true];
 
@@ -3667,10 +3665,8 @@ class BaseBuilder
 
     /**
      * Increments a numeric column by the specified value.
-     *
-     * @return bool
      */
-    public function increment(string $column, int $value = 1)
+    public function increment(string $column, int $value = 1): bool
     {
         return $this->incrementMany([$column], $value);
     }
@@ -3719,10 +3715,8 @@ class BaseBuilder
 
     /**
      * Decrements a numeric column by the specified value.
-     *
-     * @return bool
      */
-    public function decrement(string $column, int $value = 1)
+    public function decrement(string $column, int $value = 1): bool
     {
         return $this->decrementMany([$column], $value);
     }

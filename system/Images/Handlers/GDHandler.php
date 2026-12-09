@@ -323,7 +323,7 @@ class GDHandler extends BaseHandler
      * Make the image resource object if needed
      */
     #[Override]
-    protected function ensureResource()
+    protected function ensureResource(): void
     {
         $this->resource ??= $this->getImageResource(
             $this->image()->getPathname(),
@@ -398,7 +398,7 @@ class GDHandler extends BaseHandler
      * Add text overlay to an image.
      */
     #[Override]
-    protected function _text(string $text, array $options = [])
+    protected function _text(string $text, array $options = []): void
     {
         // Reverse the vertical offset
         // When the image is positioned at the bottom
