@@ -269,7 +269,7 @@ final class FabricatorTest extends CIUnitTestCase
 
         $result = $fabricator->makeArray();
 
-        $this->assertIsArray($result);
+        $this->assertSame(array_keys($this->formatters), array_keys($result));
     }
 
     public function testMakeArrayUsesOverrides(): void
