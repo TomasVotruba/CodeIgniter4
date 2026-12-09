@@ -18,7 +18,7 @@ namespace CodeIgniter\Database;
  *
  * @interal
  */
-class TableName
+readonly class TableName
 {
     /**
      * @param string $actualTable  Actual table name
@@ -28,11 +28,11 @@ class TableName
      * @param string $alias        Alias name
      */
     protected function __construct(
-        private readonly string $actualTable,
-        private readonly string $logicalTable = '',
-        private readonly string $schema = '',
-        private readonly string $database = '',
-        private readonly string $alias = '',
+        private string $actualTable,
+        private string $logicalTable = '',
+        private string $schema = '',
+        private string $database = '',
+        private string $alias = '',
     ) {
     }
 

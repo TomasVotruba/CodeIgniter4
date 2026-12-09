@@ -27,14 +27,14 @@ use Override;
 /**
  * Page Cache filter
  */
-class PageCache implements FilterInterface
+readonly class PageCache implements FilterInterface
 {
-    private readonly ResponseCache $pageCache;
+    private ResponseCache $pageCache;
 
     /**
      * @var list<int>
      */
-    private readonly array $cacheStatusCodes;
+    private array $cacheStatusCodes;
 
     public function __construct(?Cache $config = null)
     {

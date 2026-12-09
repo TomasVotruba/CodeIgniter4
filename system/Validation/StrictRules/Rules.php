@@ -19,9 +19,9 @@ use CodeIgniter\Validation\Rules as NonStrictRules;
 /**
  * Validation Rules.
  */
-class Rules
+readonly class Rules
 {
-    private readonly NonStrictRules $nonStrictRules;
+    private NonStrictRules $nonStrictRules;
 
     public function __construct()
     {

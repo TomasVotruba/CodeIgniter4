@@ -18,9 +18,9 @@ use CodeIgniter\Validation\FormatRules as NonStrictFormatRules;
 /**
  * Format validation Rules.
  */
-class FormatRules
+readonly class FormatRules
 {
-    private readonly NonStrictFormatRules $nonStrictFormatRules;
+    private NonStrictFormatRules $nonStrictFormatRules;
 
     public function __construct()
     {

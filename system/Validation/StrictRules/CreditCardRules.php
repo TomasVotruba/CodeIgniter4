@@ -22,9 +22,9 @@ use CodeIgniter\Validation\CreditCardRules as NonStrictCreditCardRules;
  *
  * @see http://en.wikipedia.org/wiki/Credit_card_number
  */
-class CreditCardRules
+readonly class CreditCardRules
 {
-    private readonly NonStrictCreditCardRules $nonStrictCreditCardRules;
+    private NonStrictCreditCardRules $nonStrictCreditCardRules;
 
     public function __construct()
     {

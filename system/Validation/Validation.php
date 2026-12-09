@@ -710,7 +710,7 @@ class Validation implements ValidationInterface
     }
 
     #[Override]
-    public function loadRuleGroup(?string $group = null)
+    public function loadRuleGroup(?string $group = null): array
     {
         if ($group === null || $group === '') {
             return [];

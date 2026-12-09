@@ -27,15 +27,15 @@ use SensitiveParameter;
  * @property-read string|null $cipher
  * @property-read string|null $key
  */
-class KeyRotationDecorator implements EncrypterInterface
+readonly class KeyRotationDecorator implements EncrypterInterface
 {
     /**
      * @param EncrypterInterface $innerHandler The wrapped encryption handler
      * @param list<string>       $previousKeys Array of previous encryption keys
      */
     public function __construct(
-        private readonly EncrypterInterface $innerHandler,
-        private readonly array $previousKeys,
+        private EncrypterInterface $innerHandler,
+        private array $previousKeys,
     ) {
     }
 
